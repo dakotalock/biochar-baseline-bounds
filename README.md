@@ -41,3 +41,7 @@ Python 3.10+, standard library only:
     python3 bounds.py --test
 
 [scenarios.csv](scenarios.csv) contains 81 synthetic scenarios. Tests verify the exact extremal distributions and cover 2,500 random-mixture inequalities.
+
+## First check against field data
+
+The [Brunei dry-mass hindcast](validation/README.md) used early measurements to predict an eight-year holdout. It missed the unwrapped site's equal-position-weight point estimate, an informative limit on extrapolating this model. The field data do not constitute a carbon inventory or statistical rejection. See the validation folder for the archived data reference, unequal-time proof, code and derived table.
